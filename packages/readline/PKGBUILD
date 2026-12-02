@@ -1,7 +1,7 @@
 # MLFS 8.12 Readline-8.3 —— §8.12（multilib：lib + lib32）；轉換規則見手冊 §7.4
 pkgname=readline
 pkgver=8.3
-pkgrel=1
+pkgrel=2
 pkgdesc="GNU readline 行編輯庫（MLFS multilib）"
 arch=('x86_64')
 url="https://tiswww.case.edu/php/chet/readline/rltop.html"

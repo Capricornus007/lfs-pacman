@@ -2,7 +2,7 @@
 # 書用 distclean 連改兩次 configure；改為三棵副本，符合 §7.4 規則 10 可重入。
 pkgname=ncurses
 pkgver=6.6
-pkgrel=1
+pkgrel=2
 pkgdesc="System V Release 4.0 curses 終端函式庫"
 arch=('x86_64')
 url="https://invisible-island.net/ncurses/"

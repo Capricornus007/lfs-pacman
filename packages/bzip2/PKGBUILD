@@ -1,7 +1,7 @@
 # MLFS 8.7 Bzip2-1.0.8 —— §8.7（multilib：lib + lib32）；轉換規則見手冊 §7.4
 pkgname=bzip2
 pkgver=1.0.8
-pkgrel=1
+pkgrel=6
 pkgdesc="高質量 bzip2 壓縮工具與 libbz2（MLFS multilib）"
 arch=('x86_64')
 url="https://www.sourceware.org/bzip2/"

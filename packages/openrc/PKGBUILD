@@ -3,7 +3,7 @@
 # pacman 以 backup=() 處理設定檔保存，這裡只做單純 DESTDIR 安裝（規則 12）。
 pkgname=openrc
 pkgver=0.63.3
-pkgrel=1
+pkgrel=2
 pkgdesc="OpenRC 依賴式 init 系統"
 arch=('x86_64')
 url="https://github.com/OpenRC/openrc"

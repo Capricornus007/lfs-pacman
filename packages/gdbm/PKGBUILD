@@ -1,7 +1,7 @@
 # MLFS 8.42 GDBM-1.26 —— §8.42（64 位主裝＋32 位只取 lib32）
 pkgname=gdbm
 pkgver=1.26
-pkgrel=1
+pkgrel=2
 pkgdesc="GNU 資料庫函式庫（含 dbm/ndbm 相容層）"
 arch=('x86_64')
 url="https://www.gnu.org/software/gdbm/"
