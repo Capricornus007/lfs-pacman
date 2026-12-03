@@ -1,6 +1,6 @@
 # BLFS cURL-8.19.0 —— §7.2 HTTPS 鏈第 5 件（離線書 basicnet/curl.html）
 pkgname=curl
-pkgver=8.19.0
+pkgver=8.23.0
 pkgrel=1
 pkgdesc="命令列 URL 傳輸工具與 libcurl"
 arch=('x86_64')
@@ -9,7 +9,7 @@ license=('custom:curl')
 options=(!strip !debug lto)
 depends=('glibc' 'openssl' 'libpsl' 'make-ca' 'zlib')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('d5d3581ba4b4df1140a26a6efcf13e61')
+md5sums=('f28835fef6d894c0559d5dbc0c071760')
 
 build() {
     cd ${pkgname}-${pkgver}
@@ -34,6 +34,6 @@ package() {
                  -name \*.1       -o  \
                  -name \*.3       -o  \
                  -name CMakeLists.txt \) -delete
-    install -d "${pkgdir}/usr/share/doc/curl-8.19.0"
-    cp -v -R docs/. "${pkgdir}/usr/share/doc/curl-8.19.0/"
+    install -d "${pkgdir}/usr/share/doc/curl-8.23.0"
+    cp -v -R docs/. "${pkgdir}/usr/share/doc/curl-8.23.0/"
 }
