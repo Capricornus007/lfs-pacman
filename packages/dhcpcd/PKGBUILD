@@ -2,7 +2,7 @@
 # 書 pre 2／pre 3 是二選一：pre 3 要先 groupadd/useradd dhcpcd（privsep）。
 # 手冊 §5.3 明確「dhcpcd 無相依」，故選 pre 2 的 --disable-privsep，bootstrap 階段最省事。
 pkgname=dhcpcd
-pkgver=10.3.0
+pkgver=10.5.3
 pkgrel=1
 pkgdesc="DHCP 用戶端（首次開機手機 USB 網路共享用）"
 arch=('x86_64')
@@ -12,7 +12,7 @@ options=(!strip !debug lto)
 depends=('glibc')
 install=dhcpcd.install
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('07d4b32791b52bc49d2a1677c7a2804e')
+md5sums=('66e35f9a0165eb43963700c3735fe2d7')
 backup=(etc/conf.d/dhcpcd)
 
 build() {
