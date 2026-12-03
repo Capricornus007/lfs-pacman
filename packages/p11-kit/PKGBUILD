@@ -1,6 +1,6 @@
 # BLFS p11-kit-0.26.2 —— §7.2 HTTPS 鏈第 2 件（離線書 postlfs/p11-kit.html）
 pkgname=p11-kit
-pkgver=0.26.2
+pkgver=0.26.6
 pkgrel=1
 pkgdesc="PKCS#11 模組管理與信任錨點函式庫"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 depends=('glibc' 'libtasn1')
 makedepends=('meson' 'ninja' 'pkgconf')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('99edde5f38697ed2d47c55544347be4e')
+md5sums=('aa172980ed37ed1a6f8f7255a5798c6e')
 
 prepare() {
     cd ${pkgname}-${pkgver}
