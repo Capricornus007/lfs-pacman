@@ -14,7 +14,13 @@ md5sums=('06cd808c8b79ec02fa580e305eede08f')
 build() {
     cd ${pkgname}-${pkgver}
     # 書 pre 1
-    ./configure --prefix=/usr --disable-static
+    # --without-libb2：上游 bug（3.8.x 同存）。系統有 /usr/lib/libb2.so 但無
+    # blake2.h → configure 的 AC_CHECK_LIB(b2) 通過、AC_CHECK_HEADERS 失敗，
+    # INC_BLAKE2 判定為「用系統 libb2」於是 bundled 的 archive_blake2sp_ref.c
+    # 不編譯；rar5.c 卻因無 header 而 include archive_blake2.h（把 blake2sp_init
+    # 改名為 __archive_blake2sp_init）→ 連結期 undefined reference。
+    # --without-libb2 跳過 libb2 偵測，改編 bundled ref，符號就齊了。
+    ./configure --prefix=/usr --disable-static --without-libb2
     make
 }
 
