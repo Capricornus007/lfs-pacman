@@ -1,7 +1,7 @@
 # MLFS 8.65 Groff-1.24.2 —— §8.65
 # 書寫 `PAGE=<paper_size>` 由施工者選紙張；沿用舊模板的 A4（台灣/中國慣用）。
 pkgname=groff
-pkgver=1.24.2
+pkgver=1.25.0
 pkgrel=1
 pkgdesc="GNU troff 文字排版系統"
 arch=('x86_64')
@@ -11,7 +11,7 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=GCC, Glibc, and Perl
 depends=('gcc' 'glibc' 'perl')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('4568a9c35000784246cfebff8e93121a')
+md5sums=('d75ab76a307f35ed24fb4845a8f0595a')
 
 build() {
     cd ${pkgname}-${pkgver}
