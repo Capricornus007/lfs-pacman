@@ -1,6 +1,6 @@
 # BLFS libpsl-0.21.5 —— §7.2 HTTPS 鏈第 4 件（離線書 basicnet/libpsl.html）
 pkgname=libpsl
-pkgver=0.21.5
+pkgver=0.23.3
 pkgrel=1
 pkgdesc="Public Suffix List 查询函式库（cURL 安全必要）"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 depends=('glibc')
 makedepends=('meson' 'ninja' 'pkgconf' 'python')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('870a798ee9860b6e77896548428dba7b')
+md5sums=('596df43f3c2a8f1d4a677b032ccbc820')
 
 build() {
     cd ${pkgname}-${pkgver}
