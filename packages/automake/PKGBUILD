@@ -1,6 +1,6 @@
 # MLFS 8.49 Automake-1.19 —— §8.49
 pkgname=automake
-pkgver=1.19
+pkgver=1.20
 pkgrel=1
 pkgdesc="GNU 自動產生 Makefile.in 的工具"
 arch=('x86_64')
@@ -10,12 +10,12 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=Bash, Coreutils, Grep, M4, Sed, and Texinfo
 depends=('bash' 'coreutils' 'grep' 'm4' 'sed' 'texinfo')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('da9b5c852b94089c7b7b16071ce8803c')
+md5sums=('7252eb0ea603064a64134ba7602c0089')
 
 build() {
     cd ${pkgname}-${pkgver}
     # 書 8.49 pre 1–2
-    ./configure --prefix=/usr --docdir=/usr/share/doc/automake-1.19
+    ./configure --prefix=/usr --docdir=/usr/share/doc/automake-1.20
     make
 }
 
