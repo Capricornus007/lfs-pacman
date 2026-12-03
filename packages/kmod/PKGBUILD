@@ -2,7 +2,7 @@
 # 書在同一 build/ 裡 `rm -rf *` 後重 setup；改用 build/ 與 build32/ 兩棵樹（規則 10）。
 # 32 位的 --cross-file=lib32 由 8.60 Meson 裝到 /usr/share/meson/cross/lib32。
 pkgname=kmod
-pkgver=34.2
+pkgver=34.4
 pkgrel=1
 pkgdesc="Linux 核心模組管理工具（depmod/modprobe…）"
 arch=('x86_64')
@@ -13,7 +13,7 @@ options=(!strip !debug lto)
 depends=('glibc' 'xz' 'zlib')
 makedepends=('meson' 'ninja' 'pkgconf')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('36f2cc483745e81ede3406fa55e1065a')
+md5sums=('5f83469509fe082ee4ef0e31cf4ab979')
 
 build() {
     cd ${pkgname}-${pkgver}
