@@ -1,6 +1,6 @@
 # MLFS 8.47 Perl-5.44.0 —— §8.47（Configure 系，非 autotools）
 pkgname=perl
-pkgver=5.44.0
+pkgver=5.45.5
 pkgrel=1
 pkgdesc="高階通用程式語言（core_perl）"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=GDBM, Glibc, and Libxcrypt
 depends=('gdbm' 'glibc' 'libxcrypt')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('55761cf1543af326492fd194647796d1')
+md5sums=('854954aa01ef0c82fb2aabec553513ce')
 
 build() {
     cd ${pkgname}-${pkgver}
@@ -20,12 +20,12 @@ build() {
     sh Configure -des                                          \
                  -D prefix=/usr                                \
                  -D vendorprefix=/usr                          \
-                 -D privlib=/usr/lib/perl5/5.44/core_perl      \
-                 -D archlib=/usr/lib/perl5/5.44/core_perl      \
-                 -D sitelib=/usr/lib/perl5/5.44/site_perl      \
-                 -D sitearch=/usr/lib/perl5/5.44/site_perl     \
-                 -D vendorlib=/usr/lib/perl5/5.44/vendor_perl  \
-                 -D vendorarch=/usr/lib/perl5/5.44/vendor_perl \
+                 -D privlib=/usr/lib/perl5/5.45/core_perl      \
+                 -D archlib=/usr/lib/perl5/5.45/core_perl      \
+                 -D sitelib=/usr/lib/perl5/5.45/site_perl      \
+                 -D sitearch=/usr/lib/perl5/5.45/site_perl     \
+                 -D vendorlib=/usr/lib/perl5/5.45/vendor_perl  \
+                 -D vendorarch=/usr/lib/perl5/5.45/vendor_perl \
                  -D man1dir=/usr/share/man/man1                \
                  -D man3dir=/usr/share/man/man3                \
                  -D pager="/usr/bin/less -isR"                 \
