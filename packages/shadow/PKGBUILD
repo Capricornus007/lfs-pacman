@@ -1,6 +1,6 @@
 # MLFS 8.31 Shadow-4.20.3 —— §8.31（系統配置步驟放 .install，不進 package()）
 pkgname=shadow
-pkgver=4.20.3
+pkgver=4.20.4
 pkgrel=1
 pkgdesc="密碼與帳號管理工具組（YESCRYPT，含 libxcrypt）"
 arch=('x86_64')
@@ -11,7 +11,7 @@ options=(!strip !debug lto)
 depends=('glibc' 'libxcrypt')
 install=shadow.install
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('dd905c09b339e825b21512df7ba49063')
+md5sums=('afcc4fb5b6ddce28ba20fc7df480670b')
 backup=(etc/login.defs)
 
 prepare() {
