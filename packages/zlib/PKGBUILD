@@ -1,6 +1,6 @@
 # MLFS 8.6 Zlib-1.3.2 —— §8.6（multilib：lib + lib32）；轉換規則見手冊 §7.4
 pkgname=zlib
-pkgver=1.3.2
+pkgver=1.4
 pkgrel=1
 pkgdesc="deflate 壓縮庫（MLFS multilib：lib + lib32）"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 # 依賴附錄：Glibc
 depends=('glibc')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('a1e6c958597af3c67d162995a342138a')
+md5sums=('5fdf67d2dbb1a155593ef68a32197df6')
 
 prepare() {
     # 兩棵構建樹：64 位用原樹（§8.6.1）；32 位用副本（§8.6.2：CFLAGS+=" -m32"、libdir=/usr/lib32）
