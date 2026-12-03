@@ -1,6 +1,6 @@
 # MLFS 8.52 Libffi-3.8.0 —— §8.52（64 位主裝＋32 位只取 lib32）
 pkgname=libffi
-pkgver=3.8.0
+pkgver=3.8.2
 pkgrel=1
 pkgdesc="外部函式呼叫介面（FFI）函式庫"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=Glibc
 depends=('glibc')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('96fe46f2a7bb82559b35a268a2c000ba')
+md5sums=('dc4caa3794ac519cd8b15aee40fd74b0')
 
 prepare() {
     rm -rf build32; cp -a ${pkgname}-${pkgver} build32
