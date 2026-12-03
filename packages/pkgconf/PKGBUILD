@@ -1,6 +1,6 @@
 # MLFS 8.21 Pkgconf-3.0.10 —— §8.21（meson 嵌入式構建＋multilib personality）；pkgconf 由舊 pkg-config 改名沿用
 pkgname=pkgconf
-pkgver=3.0.10
+pkgver=3.0.11
 pkgrel=1
 pkgdesc="包編譯/連結參數查詢器（pkg-config 兼容）"
 arch=('x86_64')
@@ -13,7 +13,7 @@ makedepends=('ninja' 'python')
 provides=('pkg-config')
 source=(${pkgname}-${pkgver}.tar.xz
         meson-1.12.1.tar.gz)
-md5sums=('a825346f51f1ca2f09dddf891e6d1e3c'
+md5sums=('d5c53daae80ef33dd46108af84f65e0a'
          'c6eb71722ba220419cbebab8b1bd895f')
 
 prepare() {
@@ -41,7 +41,7 @@ package() {
     DESTDIR="${pkgdir}" ninja install
     # 書 8.21.1：mv doc 重命名（pkgconf 的 meson install 產 doc/pkgconf/）
     if [ -d "${pkgdir}/usr/share/doc/pkgconf" ]; then
-        mv "${pkgdir}/usr/share/doc/pkgconf" "${pkgdir}/usr/share/doc/pkgconf-3.0.10"
+        mv "${pkgdir}/usr/share/doc/pkgconf" "${pkgdir}/usr/share/doc/pkgconf-3.0.11"
     fi
     # 書 8.21.1：pkg-config 三個符號連結（規則 §7.4-5：進包）
     ln -sv pkgconf "${pkgdir}/usr/bin/pkg-config"
