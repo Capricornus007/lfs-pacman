@@ -1,6 +1,6 @@
 # MLFS 8.9 Lz4-1.10.0 —— §8.9（multilib：lib + lib32）；無舊模板，依 §7.4 轉換規則自寫
 pkgname=lz4
-pkgver=1.10.0
+pkgver=1.11.1
 pkgrel=1
 pkgdesc="極快 LZ 壓縮庫與工具（MLFS multilib）"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 # 依賴附錄：Glibc
 depends=('glibc')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('dead9f5f1966d9ae56e1e32761e4e675')
+md5sums=('c7e92491e736fcf5916315103cc188c8')
 
 prepare() {
     rm -rf build32; cp -a ${pkgname}-${pkgver} build32
