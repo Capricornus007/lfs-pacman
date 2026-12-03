@@ -1,6 +1,6 @@
 # MLFS 8.79 Man-DB-2.13.1 —— §8.79
 pkgname=man-db
-pkgver=2.13.1
+pkgver=2.13.3
 pkgrel=1
 pkgdesc="man 頁面索引與檢索工具"
 arch=('x86_64')
@@ -10,13 +10,13 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=Bash, GDBM, Groff, Glibc, Gzip, Less, Libpipeline, and Zlib
 depends=('bash' 'gdbm' 'groff' 'glibc' 'gzip' 'less' 'libpipeline' 'zlib')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('b6335533cbeac3b24cd7be31fdee8c83')
+md5sums=('5bb8a42b509c0ad84a1d284a2f382c89')
 
 build() {
     cd ${pkgname}-${pkgver}
     # 書 8.79 pre 1–2
     ./configure --prefix=/usr                         \
-                --docdir=/usr/share/doc/man-db-2.13.1 \
+                --docdir=/usr/share/doc/man-db-2.13.3 \
                 --sysconfdir=/etc                     \
                 --disable-setuid                      \
                 --enable-cache-owner=bin              \
