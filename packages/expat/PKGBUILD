@@ -2,7 +2,7 @@
 # 書 pre 6 的 sed/make clean 是「同一棵樹改 configure 前不要重建 doc」；
 # 採兩棵乾淨樹後不需要（§7.4 規則 10 的等價改寫）。
 pkgname=expat
-pkgver=2.9.0
+pkgver=2.11.0
 pkgrel=1
 pkgdesc="XML 解析 C 函式庫"
 arch=('x86_64')
@@ -12,7 +12,7 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=Glibc
 depends=('glibc')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('fa5ea2bb996c624133368a87206d72af')
+md5sums=('90d463c3335cb0450fd31a8ecad50d1c')
 
 prepare() {
     rm -rf build32; cp -a ${pkgname}-${pkgver} build32
