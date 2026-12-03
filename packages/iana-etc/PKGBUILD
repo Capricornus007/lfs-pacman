@@ -1,6 +1,6 @@
 # MLFS 8.4 Iana-Etc-20261015 —— §8.4；轉換規則見手冊 §7.4
 pkgname=iana-etc
-pkgver=20261015
+pkgver=20261124
 pkgrel=1
 pkgdesc="IANA 的 /etc/services 與 /etc/protocols 數據"
 arch=('any')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 # 書 8.4 無構建依賴
 depends=()
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('ce2bd3902a91499ab38d4dda06be5be7')
+md5sums=('a37dc94fd895f4d34f100f1091db8148')
 
 package() {
     cd "${pkgname}-${pkgver}"
