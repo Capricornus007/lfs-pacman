@@ -1,6 +1,6 @@
 # MLFS 8.16 Flex-2.6.4 —— §8.16；轉換規則見手冊 §7.4
 pkgname=flex
-pkgver=2.6.4
+pkgver=2.7.15
 pkgrel=1
 pkgdesc="詞法分析器生成器（lex 兼容）"
 arch=('x86_64')
@@ -10,14 +10,14 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=Bash, Glibc, and M4；bash 為底座工具不入帳
 depends=('glibc' 'm4')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('2882e3179748cc9f9c23ec593d6adc8d')
+md5sums=('6e08383c68459a972f5e83be2208544c')
 
 build() {
     cd ${pkgname}-${pkgver}
     # 書 8.16 原文（chroot 內已無 /tools，舊模板的 HELP2MAN hack 不再需要）
     ./configure --prefix=/usr    \
                 --disable-static \
-                --docdir=/usr/share/doc/flex-2.6.4
+                --docdir=/usr/share/doc/flex-2.7.15
     make
 }
 
