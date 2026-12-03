@@ -1,6 +1,6 @@
 # MLFS 8.50 OpenSSL-4.1.0 —— §8.50（無舊模板自寫；./config 系，兩棵樹）
 pkgname=openssl
-pkgver=4.1.0
+pkgver=4.1.1
 pkgrel=1
 pkgdesc="TLS/SSL 與通用密碼學工具組"
 arch=('x86_64')
@@ -11,7 +11,7 @@ options=(!strip !debug lto)
 depends=('glibc' 'perl')
 makedepends=('zlib' 'perl')
 source=(${pkgname}-${pkgver}.tar.gz)
-md5sums=('3dd690cc5ed65605cf4d125c1176439c')
+md5sums=('3878f92f7a4b22c315e767a6243d3728')
 
 prepare() {
     cd ${pkgname}-${pkgver}
@@ -67,10 +67,10 @@ package() {
     # 書 8.50 pre 5–6
     if [ -d "${pkgdir}/usr/share/doc/openssl" ]; then
         mv -v "${pkgdir}/usr/share/doc/openssl" \
-              "${pkgdir}/usr/share/doc/openssl-4.1.0"
+              "${pkgdir}/usr/share/doc/openssl-4.1.1"
     fi
-    install -d "${pkgdir}/usr/share/doc/openssl-4.1.0"
-    cp -vfr doc/. "${pkgdir}/usr/share/doc/openssl-4.1.0/"
+    install -d "${pkgdir}/usr/share/doc/openssl-4.1.1"
+    cp -vfr doc/. "${pkgdir}/usr/share/doc/openssl-4.1.1/"
 
     cd ../build32
     # 書 8.50 pre 10
