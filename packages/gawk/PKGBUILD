@@ -1,6 +1,6 @@
 # MLFS 8.32 Gawk-5.4.1 —— §8.32
 pkgname=gawk
-pkgver=5.4.1
+pkgver=5.4.2
 pkgrel=1
 pkgdesc="GNU awk 文字處理語言"
 arch=('x86_64')
@@ -10,7 +10,7 @@ options=(!strip !debug lto)
 # 依賴附錄 RUN=Bash, Glibc, and Mpfr；bash 在批次 4 才入帳（§7.4 規則 9/11）
 depends=('bash' 'glibc' 'mpfr')
 source=(${pkgname}-${pkgver}.tar.xz)
-md5sums=('d379c2110e7a3e15347dd5559a41ad64')
+md5sums=('e060a8efe8b2215933d178b4f8e8eb94')
 
 prepare() {
     cd ${pkgname}-${pkgver}
@@ -41,5 +41,5 @@ package() {
     ln -sv gawk.1 "${pkgdir}/usr/share/man/man1/awk.1"
     # 書 8.32 pre 7
     install -vDm644 doc/{awkforai.txt,*.{eps,pdf,jpg}} \
-        -t "${pkgdir}/usr/share/doc/gawk-5.4.1"
+        -t "${pkgdir}/usr/share/doc/gawk-5.4.2"
 }
